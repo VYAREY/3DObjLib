@@ -40,7 +40,7 @@ cd vcpkg
 ### 2. Clone 3DObjLib
 
 ```bash
-git clone https://github.com/ENC3LL/3DObjLib.git
+git clone https://github.com/VYAREY/3DObjLib.git
 ```
 
 ### 3. Add to your compiler flags
